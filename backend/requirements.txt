@@ -1,0 +1,18 @@
+# --- Web & API ---
+fastapi
+uvicorn
+
+# --- AI Agents & LLM ---
+langgraph
+langchain-groq
+python-dotenv
+
+# --- Cheminformatics & Data ---
+pandas
+rdkit
+numpy
+
+# --- Deep Learning (Models) ---
+torch
+transformers
+tqdm

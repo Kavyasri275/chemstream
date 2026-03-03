@@ -1,0 +1,16 @@
+# Ignore heavy dependencies
+node_modules/
+.next/
+dist/
+build/
+
+# Ignore Python environment and cache
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore secret keys
+.env
+*.npy
+*.csv
